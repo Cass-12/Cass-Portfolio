@@ -582,12 +582,22 @@ a { color: inherit; }
 [id="L2400837117"] .cass-orbit-card { width: 36vw; height: 51vw; }
 }
 
-/* ===== TITLE ON TOP + HIGHER STAR BUTTON ===== */
-[id="L2400837117"] .cass-hobbies-section { justify-content: flex-start; }
-[id="L2400837117"] .cass-hobbies-header { z-index: 10; }
-[id="L2400837117"] .cass-star { top: -60px; }
-@media (max-width: 700px) {
-[id="L2400837117"] .cass-star { top: -25px; }
+/* ===== STAR BUTTON BELOW FLOATING GALLERY ===== */
+
+[id="L2400837117"] .cass-hobbies-section {
+    justify-content: flex-start;
+}
+
+[id="L2400837117"] .cass-hobbies-header {
+    z-index: 10;
+}
+
+[id="L2400837117"] .cass-star {
+    position: relative !important;
+    top: auto !important;
+    display: flex !important;
+    margin: 20px auto 0 !important;
+    z-index: 7;
 }
 
 /* ===== ABOUT ME ===== */
@@ -744,3 +754,30 @@ html { scroll-behavior: smooth; }
 [id="L2400837117"] .cass-heading { font-size: clamp(28px, 3.2vw, 52px) !important; }
 [id="L2400837117"] .cass-hobbies-header h2 { font-size: clamp(44px, 6vw, 100px) !important; line-height: 1.05; }
 [id="L2400837117"] .ti { width: 1.4em; height: 1.4em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ===== CONTACT EMAIL: PREVENT CLIPPING ===== */
+
+[id="L2400837117"] .post-side {
+    min-width: 0;
+    font-size: 14px;
+    gap: 12px;
+}
+
+[id="L2400837117"] .post-side a {
+    display: block;
+    max-width: 100%;
+    font-size: clamp(11px, 1vw, 14px);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+[id="L2400837117"] .postcard {
+    min-width: 0;
+}
+
+@media (max-width: 700px) {
+    [id="L2400837117"] .post-side a {
+        font-size: 13px;
+    }
+}
